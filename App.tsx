@@ -346,9 +346,9 @@ export default function App() {
         
         {/* Header */}
         <header className="flex flex-col items-center text-center space-y-2 mb-12">
-           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-anime-primary/20 border border-anime-primary/50 text-anime-primary text-xs font-bold uppercase tracking-widest">
+           {/* <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-anime-primary/20 border border-anime-primary/50 text-anime-primary text-xs font-bold uppercase tracking-widest">
              <Sparkles size={12} /> Powered by Gemini 2.5
-           </div>
+           </div> */}
            <h1 className="text-4xl md:text-6xl font-black tracking-tight text-white drop-shadow-[0_0_15px_rgba(139,92,246,0.5)]">
              AniVoice <span className="text-transparent bg-clip-text bg-gradient-to-r from-anime-accent to-anime-pop">Director</span>
            </h1>
